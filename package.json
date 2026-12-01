@@ -1,0 +1,22 @@
+{
+  "name": "ai-crypto-bot",
+  "version": "1.0.0",
+  "description": "Discord AI + Crypto/Saham Bot with TypeScript",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts"
+  },
+  "dependencies": {
+    "axios": "^1.6.7",
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.5",
+    "tsx": "^4.23.15",
+    "typescript": "^5.3.3"
+  }
+}
